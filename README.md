@@ -1,9 +1,6 @@
-mcp[cli]
-python-dotenv
-
-
-
 # AI CV Builder MCP
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/fatimaiqbal34-ai-cv-builder-mcp-6vc3uj)](https://m8ven.ai/mcp/fatimaiqbal34-ai-cv-builder-mcp-6vc3uj)
 
 An AI-powered CV Builder built with Python and the
 Model Context Protocol (MCP).
