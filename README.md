@@ -1,3 +1,6 @@
+mcp[cli]
+python-dotenv
+
 # AI CV Builder MCP
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/fatimaiqbal34-ai-cv-builder-mcp-6vc3uj)](https://m8ven.ai/mcp/fatimaiqbal34-ai-cv-builder-mcp-6vc3uj)
@@ -23,17 +26,21 @@ improving, and analyzing professional CV content.
 ## MCP Tools
 
 ### build_cv
+
 Creates a professional CV based on candidate information
 and target job.
 
 ### improve_section
+
 Improves an existing CV section using professional,
 recruiter-friendly language.
 
 ### job_match
+
 Analyzes candidate skills against a target role.
 
 ### skill_recommendations
+
 Recommends relevant skills for a target job.
 
 ## Technology Stack
